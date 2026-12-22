@@ -1,0 +1,58 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Logs and run-time output
+*.log
+
+# Secrets: env files, keys, tokens, credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*secret*
+*secrets*
+*credential*
+*credentials*
+*token*
+*apikey*
+*api_key*
+
+# Large generated files (GitHub rejects files over 100 MB)
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.h5
+*.avi
+*.mov
+*.mkv
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+# Office lock files
+~$*
